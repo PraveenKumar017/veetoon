@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veetoon Health Foods — 100% preservative-free functional foods and traditional wellness blends. Nourishing Families Naturally since 2019.">
+  <title>Veetoon Health Foods — Nourishing Families Naturally</title>
+  <link rel="icon" href="veetoon_logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to products</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Veetoon Health Foods home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="veetoon_logo.png" alt="" width="44" height="44">
+        </span>
+        <span class="brand-text">
+          <strong>Veetoon</strong>
+          <small>Health Foods · Est. 2019</small>
+        </span>
+      </a>
+
+      <form class="header-search" role="search" id="search-form">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M16 16L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="search-input" placeholder="Search blends, ingredients, benefits…" aria-label="Search products" autocomplete="off">
+        <button type="button" class="search-clear" id="search-clear" aria-label="Clear search" hidden>&times;</button>
+      </form>
+
+      <button class="cart-toggle" id="cart-toggle" type="button" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.45-1.1L21 8H6.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+          <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+        </svg>
+        <span class="cart-toggle-label">Cart</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Functional Foods &amp; Personal Care · Since 2019</p>
+          <h1>Nourishing Families <em>Naturally.</em></h1>
+          <p class="hero-lead">Wholesome, preservative-free blends rooted in traditional wellness — made with honest, plant-based ingredients for every part of your day.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">Shop the collection</a>
+            <a class="btn btn-ghost" href="#values">Our values</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>27</strong><span>Thoughtful blends</span></div>
+            <div><strong>7</strong><span>Daily rituals</span></div>
+            <div><strong>0</strong><span>Added preservatives</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-halo"></div>
+          <div class="hero-pack hero-pack--back">
+            <span class="pack-brand">VEETOON</span>
+            <span class="pack-leaf">&#10047;</span>
+            <span class="pack-title">Moringa<br>Soup Mix</span>
+            <span class="pack-foot">100% NATURAL</span>
+          </div>
+          <div class="hero-pack hero-pack--front">
+            <span class="pack-brand">VEETOON</span>
+            <span class="pack-leaf">&#10047;</span>
+            <span class="pack-title">AM Protein<br>Mix</span>
+            <span class="pack-foot">NO ADDED SUGAR</span>
+          </div>
+          <div class="hero-pack hero-pack--side">
+            <span class="pack-brand">VEETOON</span>
+            <span class="pack-leaf">&#10047;</span>
+            <span class="pack-title">Golden<br>Milk</span>
+            <span class="pack-foot">NIGHT RITUAL</span>
+          </div>
+          <div class="hero-badge">
+            <span>100%</span>
+            <small>Preservative<br>Free</small>
+          </div>
+        </div>
+      </div>
+      <div class="values-ribbon">
+        <div class="container values-ribbon-inner" id="values-ribbon"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The Collection</p>
+            <h2 id="catalog-title">All Blends</h2>
+            <p class="catalog-subtitle" id="catalog-subtitle">From your first sip in the morning to a warm cup before bed.</p>
+          </div>
+          <div class="catalog-controls">
+            <label class="sort-control">
+              <span>Sort by</span>
+              <select id="sort-select" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <nav class="category-nav" id="category-nav" aria-label="Product categories"></nav>
+
+        <p class="result-meta" id="result-meta"></p>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No blends match your search.</p>
+          <button type="button" class="btn btn-ghost" id="reset-filters">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="values-section" id="values">
+      <div class="container values-inner">
+        <div class="values-copy">
+          <p class="eyebrow">Our Promise</p>
+          <h2>Traditional wellness,<br>honest ingredients.</h2>
+          <p>Since 2019, Veetoon Health Foods has crafted functional foods and personal care essentials for families who care about what goes into every meal. No shortcuts, no refined sugar, no maida — just nourishing plants and time-tested recipes.</p>
+        </div>
+        <div class="values-grid" id="values-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Veetoon Health Foods</strong>
+        <p>Nourishing Families Naturally. · Est. 2019</p>
+      </div>
+      <p class="footer-note">All prices in Indian Rupees (₹). Product information is drawn from the Veetoon catalog.</p>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">Your Basket</p>
+        <h2>Shopping Cart</h2>
+      </div>
+      <button type="button" class="icon-btn" id="cart-close" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">₹0</strong>
+      </div>
+      <p class="cart-note">Delivery and taxes calculated at checkout.</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+      <button type="button" class="btn btn-text btn-block" id="continue-shopping">Continue shopping</button>
+    </div>
+  </aside>
+
+  <div class="modal-overlay" id="checkout-modal" hidden>
+    <div class="checkout-dialog" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button type="button" class="icon-btn modal-close" id="checkout-close" aria-label="Close checkout">&times;</button>
+      <div id="checkout-view">
+        <p class="eyebrow">Almost There</p>
+        <h2 id="checkout-title">Checkout</h2>
+        <p class="checkout-summary" id="checkout-summary"></p>
+        <form id="checkout-form" class="checkout-form">
+          <label>Full name <input type="text" name="name" required placeholder="Your name"></label>
+          <label>Phone number <input type="tel" name="phone" required placeholder="10-digit mobile number" pattern="[0-9+\-\s]{10,15}"></label>
+          <label>Delivery address <textarea name="address" required rows="3" placeholder="House, street, city, PIN"></textarea></label>
+          <fieldset class="payment-fieldset">
+            <legend>Payment method</legend>
+            <label class="radio-option"><input type="radio" name="payment" value="Cash on Delivery" checked> Cash on Delivery</label>
+            <label class="radio-option"><input type="radio" name="payment" value="UPI on Delivery"> UPI on Delivery</label>
+          </fieldset>
+          <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+        </form>
+      </div>
+      <div id="order-confirmation" class="order-confirmation" hidden>
+        <div class="confirm-icon" aria-hidden="true">&#10003;</div>
+        <h2>Order Placed!</h2>
+        <p id="confirmation-message"></p>
+        <button type="button" class="btn btn-primary btn-block" id="done-btn">Back to Store</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
